@@ -1,0 +1,106 @@
+
+/* Modern minimalist style */
+:root{
+  --max-width:900px;
+  --accent:#111;
+  --muted:#666;
+  --gap:14px;
+  --radius:8px;
+  --bg:#ffffff;
+}
+
+*{box-sizing:border-box}
+html,body{height:100%}
+body{
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+  margin:0;
+  color:var(--accent);
+  background:var(--bg);
+  -webkit-font-smoothing:antialiased;
+  -moz-osx-font-smoothing:grayscale;
+  line-height:1.45;
+}
+
+.container{
+  max-width:var(--max-width);
+  margin:0 auto;
+  padding:28px;
+}
+
+.site-header{
+  border-bottom:1px solid #eee;
+  background:transparent;
+}
+
+.logo{
+  font-weight:700;
+  margin:0;
+  font-size:28px;
+  letter-spacing:0.5px;
+}
+
+.tagline{
+  margin:4px 0 0 0;
+  color:var(--muted);
+  font-size:13px;
+}
+
+.menu-section{
+  margin-top:26px;
+  padding-top:6px;
+  border-top:1px solid #f2f2f2;
+}
+
+.menu-section h2{
+  margin:0 0 12px 0;
+  font-size:18px;
+  font-weight:600;
+  color:var(--accent);
+}
+
+.grid{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+  gap:var(--gap);
+}
+
+.item{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  padding:10px 12px;
+  border-radius:6px;
+  border:1px solid #fafafa;
+}
+
+.item span{display:block}
+
+.price{
+  color:var(--muted);
+  font-weight:600;
+  min-width:48px;
+  text-align:right;
+}
+
+.note{
+  grid-column:1 / -1;
+  color:var(--muted);
+  font-size:14px;
+  padding:6px 10px;
+}
+
+.site-footer{
+  border-top:1px solid #eee;
+  margin-top:36px;
+  padding:20px 0;
+  color:var(--muted);
+  font-size:13px;
+  text-align:center;
+}
+
+/* responsive tweaks */
+@media (max-width:520px){
+  .container{padding:18px}
+  .logo{font-size:22px}
+  .grid{grid-template-columns:1fr}
+}
